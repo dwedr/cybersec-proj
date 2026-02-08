@@ -1,0 +1,41 @@
+{
+  "name": "cybersec-proj",
+  "version": "1.0.0",
+  "description": "A simple cybersec project",
+  "homepage": "https://github.com/dwedr/cybersec-proj#readme",
+  "bugs": {
+    "url": "https://github.com/dwedr/cybersec-proj/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/dwedr/cybersec-proj.git"
+  },
+  "license": "MIT",
+  "author": "",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "watch:ts": "tsc -w",
+    "watch:node": "nodemon --watch dist --ext js,json --exec \"node dist/index.js\"",
+    "dev": "npm run build && concurrently -k \"npm:watch:*\"",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.4.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.19.2",
+    "jose": "^6.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mariadb": "3.0.0",
+    "sequelize": "6.37.0",
+    "umzug": "3.8.2"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "concurrently": "^9.0.1"
+  }
+}
